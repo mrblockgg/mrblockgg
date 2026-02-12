@@ -1,4 +1,3 @@
 ## Hi there 👋
 
-My stack: Java, Gradle, Spring, Spring Boot, Spring Data, Spring Web, PostgreSQL, MongoDB, Bukkit, Hibernate, Linux, CI/CD
-In future: RabbitMQ, Kafka, Docker
+![test](https://i.pinimg.com/originals/25/4c/3a/254c3ab0cbf821a1dd0b558c57269238.gif?nii=t)
